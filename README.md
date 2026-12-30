@@ -70,6 +70,7 @@ Grouped by what you reach for them to do. Entries are alphabetical within each g
 
 - [Gmsh](https://gmsh.info/) — 3D finite element mesh generator with built-in pre- and post-processing ([source](https://gitlab.onelab.info/gmsh/gmsh))
 - [MeshLab](https://github.com/cnr-isti-vclab/meshlab) — mesh processing system for cleaning, repairing and simplifying, scriptable through PyMeshLab
+- [stl-to-step](https://github.com/shenjiayi692-maker/stl-to-step) — zero-dependency JavaScript library and CLI that writes STL meshes as faceted STEP AP214 files, one planar face per triangle
 - [trimesh](https://github.com/mikedh/trimesh) — Python library for loading and operating on triangular meshes
 
 ### Simulation & multiphysics
